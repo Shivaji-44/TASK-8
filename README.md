@@ -16,3 +16,6 @@ The following steps were executed to build the dashboard, highlighting key techn
 1. Data Preparation
 • The Superstore_Sales.csv file was imported into Power BI Desktop.
 • Data types for Sales and Profit were confirmed as Decimal Number, and Order Date as Date.
+<img width="1309" height="542" alt="SC TASK 8" src="https://github.com/user-attachments/assets/e8e239b2-222f-4e92-9e35-bfaf3aa7656b" />
+
+
